@@ -39,12 +39,26 @@ Portable microphone recorder · Alt + 0
 
 ## SAIPEN ecosystem
 
+<table>
+<tr>
+<td width="42%" align="center">
+<a href="https://github.com/vacterro/zaicode"><img src="https://raw.githubusercontent.com/vacterro/zaicode/master/docs/screenshots/01-workspace.png" alt="ZAICODE main workspace" width="360"></a>
+</td>
+<td>
+<h3><a href="https://github.com/vacterro/zaicode">ZAICODE</a></h3>
+<p>One control room for multi-project AI coding. Coordinate agents, inspect live SAIPEN state, route work, schedule tasks and configure independent AI Director review campaigns. Windows-first, under active development.</p>
+<p><img src="https://img.shields.io/badge/AI-Multi%20agent-D4B86A?style=flat-square" alt="Multi-agent"> <img src="https://img.shields.io/badge/SAIPEN-Integrated-75663D?style=flat-square" alt="SAIPEN integrated"> <img src="https://img.shields.io/badge/Windows-Workbench-4B6948?style=flat-square" alt="Windows workbench"></p>
+<p><a href="https://github.com/vacterro/zaicode"><strong>Project &amp; screenshots</strong></a> · <a href="https://github.com/vacterro/zaicode#install-in-one-click">Install</a></p>
+</td>
+</tr>
+</table>
+
 The [**SAIPEN**](https://github.com/vacterro/saipen) protocol is the foundation for durable, inspectable AI-agent work across sessions. [SAIPEN HQ](https://github.com/saipenhq) is the public organization hub; its [project map](https://github.com/saipenhq/.github/blob/main/docs/PROJECTS.md) and [branding contract](https://github.com/saipenhq/.github/blob/main/docs/BRANDING.md) define the shared network.
 
 | Project | Purpose |
 |---|---|
-| [**SAIPEN**](https://github.com/vacterro/saipen) | Vendor-neutral continuation, project state, recovery, validation and handoff. |
 | [**ZAICODE**](https://github.com/vacterro/zaicode) | Multi-agent operator workbench, scheduling and quota-aware routing. |
+| [**SAIPEN**](https://github.com/vacterro/saipen) | Vendor-neutral continuation, project state, recovery, validation and handoff. |
 | [**SAIPENVIEW**](https://github.com/vacterro/saipenview) | Visual control center for project state, tickets and conformance. |
 | [**SAIMAIL**](https://github.com/vacterro/saimail) | Local-first, evidence-aware agent messaging and correspondence. |
 | [**AUDAPACK**](https://github.com/vacterro/audapack) | Audit packaging, workflow automation and verified handoffs. |
@@ -54,6 +68,20 @@ The [**SAIPEN**](https://github.com/vacterro/saipen) protocol is the foundation 
 **More agent tools:** [SAIWORK2](https://github.com/vacterro/saiwork2) · [SAIPLAN](https://github.com/vacterro/saiplan) · [SAITALK](https://github.com/vacterro/saitalk) · [SAICONT](https://github.com/vacterro/saicont) · [SAIPET](https://github.com/vacterro/saipet) · [9router_extra](https://github.com/vacterro/9router_extra)
 
 ## Desktop & automation
+
+<table>
+<tr>
+<td width="42%" align="center">
+<a href="https://github.com/vacterro/FastPrompter"><img src="https://raw.githubusercontent.com/vacterro/FastPrompter/main/docs/images/readme/00-main-workspace.webp" alt="FastPrompter main workspace" width="360"></a>
+</td>
+<td>
+<h3><a href="https://github.com/vacterro/FastPrompter">FastPrompter</a></h3>
+<p>A keyboard-first, local-first Windows workspace for persistent notes, AI prompts, reusable snippets, project files and timers. Summon it from anywhere with <strong>Alt+X</strong>; text is saved automatically.</p>
+<p><img src="https://img.shields.io/badge/Windows-Portable-D4B86A?style=flat-square" alt="Windows portable"> <img src="https://img.shields.io/badge/Alt%2BX-Global%20hotkey-75663D?style=flat-square" alt="Alt+X global hotkey"> <img src="https://img.shields.io/badge/Data-Local%20first-4B6948?style=flat-square" alt="Local-first data"></p>
+<p><a href="https://github.com/vacterro/FastPrompter"><strong>Project &amp; quick start</strong></a> · <a href="https://github.com/vacterro/FastPrompter/releases">Releases</a></p>
+</td>
+</tr>
+</table>
 
 | Project | Purpose |
 |---|---|
