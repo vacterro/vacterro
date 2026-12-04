@@ -154,6 +154,7 @@ Support is entirely optional; projects remain public and usable either way.
 [![Boosty](https://img.shields.io/badge/Boosty-support-F15F2C)](https://boosty.to/vacuum34/donate)
 [![PayPal](https://img.shields.io/badge/PayPal-support-00457C?logo=paypal&logoColor=white)](https://paypal.me/AlexNelin)
 [![Revolut](https://img.shields.io/badge/Revolut-support-191C1F)](https://revolut.me/alexnf7xb)
+[![Wise](https://img.shields.io/badge/Wise-support-9FE870?logo=wise&logoColor=163300)](https://wise.com/pay/me/aleksn24)
 
 Bank transfer and crypto options are listed in [**SUPPORT.md**](SUPPORT.md), with the exact network for each address.
 
@@ -166,5 +167,5 @@ Bank transfer and crypto options are listed in [**SUPPORT.md**](SUPPORT.md), wit
 
 <!-- VACTERRO_SUPPORT:BEGIN -->
 ---
-<sub>If this project is useful to you, optional support: [Buy Me a Coffee](https://buymeacoffee.com/vacuum34) · [Boosty](https://boosty.to/vacuum34/donate) · [PayPal](https://paypal.me/AlexNelin) · [Revolut](https://revolut.me/alexnf7xb) · [other ways](https://github.com/vacterro/vacterro/blob/main/SUPPORT.md)</sub>
+<sub>If this project is useful to you, optional support: [Buy Me a Coffee](https://buymeacoffee.com/vacuum34) · [Boosty](https://boosty.to/vacuum34/donate) · [PayPal](https://paypal.me/AlexNelin) · [Revolut](https://revolut.me/alexnf7xb) · [Wise](https://wise.com/pay/me/aleksn24) · [other ways](https://github.com/vacterro/vacterro/blob/main/SUPPORT.md)</sub>
 <!-- VACTERRO_SUPPORT:END -->
