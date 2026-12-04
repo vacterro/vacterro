@@ -67,10 +67,25 @@ The [**SAIPEN**](https://github.com/vacterro/saipen) protocol is the foundation 
 
 ## Battlezone toolkit
 
-Tools for Battlezone: Combat Commander modding and asset workflows. These newer projects are under active development; see each repository for verified capabilities and limitations.
+Tools for Battlezone: Combat Commander modding, map compatibility and asset workflows. See each repository for verified capabilities and limitations.
+
+<table>
+<tr>
+<td width="42%" align="center">
+<a href="https://github.com/vacterro/bz-map-converter"><img src="https://raw.githubusercontent.com/vacterro/bz-map-converter/main/docs/screenshot.png" alt="BZN Map Compatibility Converter" width="360"></a>
+</td>
+<td>
+<h3><a href="https://github.com/vacterro/bz-map-converter">BZN Map Compatibility Converter</a></h3>
+<p>Convert supported newer maps and map packs for the public <strong>2.0.185</strong> build. Drag and drop, preserve original files, and restore original BZN bytes with the generated metadata.</p>
+<p><img src="https://img.shields.io/badge/BZCC-2.0.185-D4B86A?style=flat-square" alt="BZCC 2.0.185"> <img src="https://img.shields.io/badge/Windows-Portable-75663D?style=flat-square" alt="Windows portable"> <img src="https://img.shields.io/badge/Offline-Local%20first-4B6948?style=flat-square" alt="Offline"></p>
+<p><a href="https://github.com/vacterro/bz-map-converter"><strong>Project &amp; quick start</strong></a> · <a href="https://github.com/vacterro/bz-map-converter/releases">Releases</a></p>
+</td>
+</tr>
+</table>
 
 | Project | Purpose |
 |---|---|
+| [**BZN Map Compatibility Converter**](https://github.com/vacterro/bz-map-converter) | Portable map and terrain compatibility converter for supported 2.0.185 layouts. |
 | [**BZ_MAP_MAG**](https://github.com/vacterro/BZ_MAP_MAG) | 2D/3D terrain and map editing with native map export. |
 | [**BZ_ODF_SHAMAN**](https://github.com/vacterro/BZ_ODF_SHAMAN) | Visual ODF authoring, simulation and validation laboratory. |
 | [**BZ_XSI_MSH_FBX_CONVERTER**](https://github.com/vacterro/BZ_XSI_MSH_FBX_CONVERTER) | Battlezone XSI/MSH conversion to GLB, glTF, OBJ and FBX (via Blender). |
