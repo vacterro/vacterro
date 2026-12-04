@@ -8,6 +8,7 @@ If any of these projects save you time and you'd like to buy me an ice cream, th
 - Boosty: https://boosty.to/vacuum34/donate
 - PayPal: https://paypal.me/AlexNelin
 - Revolut: https://revolut.me/alexnf7xb
+- Wise: [@aleksn24](https://wise.com/pay/me/aleksn24)
 
 ## Bank transfer (EUR)
 - Bank: **LHV**
